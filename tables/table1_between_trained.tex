@@ -1,0 +1,21 @@
+% made by analysis/make_tables.py from results/ - do not edit by hand; re-run the script instead
+\begin{table*}[t]
+\centering
+\caption{Between-trained-values test at 200\,ns: FDD (UL$\to$DL) vs TDD (same band) versions of each architecture.}
+\label{tab:between}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+Model & FDD worse (\%) & Extra FDD & Extra TDD & FDD$>$TDD (\%) & Sign test $p$ & Speeds worse (\%) \\
+\midrule
+CSI-4CAST & 98 & +0.62 & +0.007 & 87 & $2\cdot10^{-8}$ & 7 \\
+LLM4CP & 100 & +0.62 & $-$0.002 & 100 & $10^{-16}$ & 10 \\
+RNN & 87 & +0.58 & +0.000 & 89 & $3\cdot10^{-9}$ & 7 \\
+STEMGNN & 69 & +0.14 & $-$0.002 & 67 & 0.02 & 7 \\
+CNN & 31 & $-$0.01 & $-$0.005 & 54 & 0.68 & 13 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\linewidth}{\scriptsize 54 matched cases per model (CDL-A, C, D $\times$ 1, 10, 30 m/s $\times$ 6 SNRs). Extra error = median NMSE above the worse of the two trained neighbors (100 and 300 ns). Last column: untrained speeds (3--27 m/s) against their trained neighbors, the control. Data: published CSI-4CAST results.}
+\end{table*}

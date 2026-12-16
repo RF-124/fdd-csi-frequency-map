@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+# local job queue used by tools/gpu_runner.py
+gpu_queue/
+# never commit datasets or downloaded weights (they live in the CSI-4CAST folder)
+*.pt
+!checkpoints/*.pt
+_download_tmp/
+results/_scratch/
+
+# smoke-test scratch (if placed inside the repo)
+_smoke/

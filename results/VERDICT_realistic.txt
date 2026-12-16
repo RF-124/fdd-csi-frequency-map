@@ -1,0 +1,12 @@
+
+REALISTIC REPORTS - VERDICT (k = 5, with switch)
+============================================================
+A-200-10   perfect +4.25 | noisy10 +4.21 | comp32 +4.28 | comp16 +4.20
+A-400-10   perfect +4.50 | noisy10 +4.50 | comp32 +4.49 | comp16 +4.46
+B-100-10   perfect +1.21 | noisy10 +1.16 | comp32 +1.37 | comp16 +1.50
+A-30-10    perfect +0.00 | noisy10 +0.00 | comp32 +0.00 | comp16 +0.00
+
+R1 keeps >= 70% of perfect gain : PASS  (noisy10 99%, comp32 102%)
+R2 never worse than no adaptation: PASS  (worst draw +0.79 dB)
+R3 known condition safe          : PASS  (noisy10 +0.00, comp32 +0.00, comp16 +0.00)
+total 77.4 min

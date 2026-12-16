@@ -1,0 +1,176 @@
+{
+  "settings": {
+    "max_per_folder": 1000,
+    "val_per_folder": 100,
+    "epochs": 30,
+    "lr": 0.001,
+    "batch": 16,
+    "device": "cuda",
+    "dry_run": false
+  },
+  "train_samples": 2700,
+  "val_samples": 300,
+  "before": {
+    "ul_head": 0.9096233373880387,
+    "dl_head_on_dl": 0.2056789224346479,
+    "no_prediction_ul": 1.7784625879923504
+  },
+  "after": {
+    "ul_head": 0.1126199963192145,
+    "dl_head_on_dl": 0.2056789224346479,
+    "no_prediction_ul": 1.7784625879923504
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_ul_nmse": 0.21919846283064948,
+      "val_ul_nmse": 0.1352218588689963
+    },
+    {
+      "epoch": 2,
+      "train_ul_nmse": 0.12176406240021741,
+      "val_ul_nmse": 0.1273784341911475
+    },
+    {
+      "epoch": 3,
+      "train_ul_nmse": 0.1158396514919069,
+      "val_ul_nmse": 0.12335964332024256
+    },
+    {
+      "epoch": 4,
+      "train_ul_nmse": 0.11322943153204741,
+      "val_ul_nmse": 0.12867024143536884
+    },
+    {
+      "epoch": 5,
+      "train_ul_nmse": 0.11090339729079494,
+      "val_ul_nmse": 0.12119695762793223
+    },
+    {
+      "epoch": 6,
+      "train_ul_nmse": 0.10965660068723891,
+      "val_ul_nmse": 0.11886050055424373
+    },
+    {
+      "epoch": 7,
+      "train_ul_nmse": 0.10843098918596904,
+      "val_ul_nmse": 0.1170976013938586
+    },
+    {
+      "epoch": 8,
+      "train_ul_nmse": 0.1077943664237305,
+      "val_ul_nmse": 0.11654416278004646
+    },
+    {
+      "epoch": 9,
+      "train_ul_nmse": 0.10691874228141926,
+      "val_ul_nmse": 0.11711432586113611
+    },
+    {
+      "epoch": 10,
+      "train_ul_nmse": 0.10680967871789579,
+      "val_ul_nmse": 0.11564394464095433
+    },
+    {
+      "epoch": 11,
+      "train_ul_nmse": 0.10594715434092063,
+      "val_ul_nmse": 0.11590226213137308
+    },
+    {
+      "epoch": 12,
+      "train_ul_nmse": 0.10534963181725254,
+      "val_ul_nmse": 0.11564803332090377
+    },
+    {
+      "epoch": 13,
+      "train_ul_nmse": 0.10517197675175137,
+      "val_ul_nmse": 0.11723110755284627
+    },
+    {
+      "epoch": 14,
+      "train_ul_nmse": 0.10464665571848551,
+      "val_ul_nmse": 0.11563891390959422
+    },
+    {
+      "epoch": 15,
+      "train_ul_nmse": 0.1046664422529715,
+      "val_ul_nmse": 0.11388179416457812
+    },
+    {
+      "epoch": 16,
+      "train_ul_nmse": 0.10393947435749902,
+      "val_ul_nmse": 0.11465445399284363
+    },
+    {
+      "epoch": 17,
+      "train_ul_nmse": 0.10372312117505957,
+      "val_ul_nmse": 0.11400030106306076
+    },
+    {
+      "epoch": 18,
+      "train_ul_nmse": 0.10330383904554226,
+      "val_ul_nmse": 0.11365234712759653
+    },
+    {
+      "epoch": 19,
+      "train_ul_nmse": 0.10309151934252844,
+      "val_ul_nmse": 0.1136682498951753
+    },
+    {
+      "epoch": 20,
+      "train_ul_nmse": 0.10299228312792602,
+      "val_ul_nmse": 0.11287240092953046
+    },
+    {
+      "epoch": 21,
+      "train_ul_nmse": 0.10266849277196106,
+      "val_ul_nmse": 0.1140201851228873
+    },
+    {
+      "epoch": 22,
+      "train_ul_nmse": 0.10257008548136111,
+      "val_ul_nmse": 0.11290251190463702
+    },
+    {
+      "epoch": 23,
+      "train_ul_nmse": 0.10229136856617752,
+      "val_ul_nmse": 0.1128201591471831
+    },
+    {
+      "epoch": 24,
+      "train_ul_nmse": 0.10212980996679377,
+      "val_ul_nmse": 0.11294421528776487
+    },
+    {
+      "epoch": 25,
+      "train_ul_nmse": 0.10195075932476255,
+      "val_ul_nmse": 0.11267239138484002
+    },
+    {
+      "epoch": 26,
+      "train_ul_nmse": 0.10181581967406803,
+      "val_ul_nmse": 0.11264246175686518
+    },
+    {
+      "epoch": 27,
+      "train_ul_nmse": 0.10172805084122552,
+      "val_ul_nmse": 0.11270483687520028
+    },
+    {
+      "epoch": 28,
+      "train_ul_nmse": 0.10164844931275756,
+      "val_ul_nmse": 0.1126199963192145
+    },
+    {
+      "epoch": 29,
+      "train_ul_nmse": 0.10157130363914701,
+      "val_ul_nmse": 0.11264602035284042
+    },
+    {
+      "epoch": 30,
+      "train_ul_nmse": 0.1015748217260396,
+      "val_ul_nmse": 0.11263327464461327
+    }
+  ],
+  "minutes": 12.1
+}

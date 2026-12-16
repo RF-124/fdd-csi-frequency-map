@@ -1,0 +1,37 @@
+PRE-REGISTRATION RECORD, copied unchanged from the original working folder (written 2026-11-30 before the run).
+File names below refer to that folder; in this repository the test is experiments/14_confirm_repair.py and
+fdd_freqmap/confirm_repair.py, the result is results/week6_confirm_repair.json and results/VERDICT_confirm.txt.
+----------------------------------------------------------------------------------------------------------------
+CONFIRMATION TEST OF THE REPAIR - PRE-REGISTERED 2026-11-30 (written and approved before any data was downloaded or run)
+=========================================================================================================================
+Question: does the narrowed repair claim hold on scenarios never used before?
+  Claim: "when the frequency mapping fails badly, 5 DL reports + ARL-only adaptation + the switch recover at least half
+  of the 40-report gain, and never make things worse."
+
+Scenarios (6), chosen by a rule derived from the diagnosis, before seeing any result on them:
+  NLOS trained channel models (CDL-A, CDL-C) at the untrained delay spreads 200 and 400 ns, at trained speeds,
+  excluding A-200-10 and A-400-10 (already used):
+  C-200-10, C-400-10, A-200-1, A-400-1, A-200-30, A-400-30
+
+Method: identical to the main study (tta/fewshot_study.py, unchanged): pool = samples 0-39, held-out = 50-99,
+  k in {5, 40}, 3 draws (seeds 100, 101, 102), ARL only, Adam, 30 steps, lr 1e-4, batch min(4, k), input SNR 10 dB,
+  switch: adapt only if the frozen DL NMSE on the k reports > 0.54.
+
+Rule:
+  Eligible scenario = switch on in >= 2 of 3 draws at k = 5 AND mean 40-report gain >= 1 dB.
+  Fewer than 3 eligible scenarios -> INCONCLUSIVE.
+  C1 Enough  : in at least 2/3 of the eligible scenarios (rounded up), mean 5-report gain (with switch) >= 50% of the
+               mean 40-report gain.
+  C2 Reliable: no single 5-report draw (with switch) in an eligible scenario is negative.
+  PASS = C1 and C2.
+
+Meaning for the paper:
+  PASS         -> the repair claim is confirmed on 6 fresh scenarios fixed in advance.
+  FAIL / INCONCLUSIVE -> the repair claim stays limited to the 3 observed cases (A-200, A-400, B-100), written as a
+                  "partial repair"; diagnosis + negative result carry the paper. The release folder is not changed.
+Recorded without pass/fail: frozen held-out error per scenario; always-adapt (no switch) gains.
+
+Files: week6_download_confirm.py, week6_confirm_repair.py, week6_confirm_verdict.py
+Outputs: analysis/week6_confirm_repair.json, VERDICT_confirm.txt
+(The existing study code also writes its own T1-T4 summary; here it goes to VERDICT_confirm_T1T4_auto.txt and is
+ NOT the verdict of this test - its T1/T3/T4 do not apply to this design.)

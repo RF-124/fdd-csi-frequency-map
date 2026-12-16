@@ -1,0 +1,27 @@
+% made by analysis/make_tables.py from results/ - do not edit by hand; re-run the script instead
+\begin{table}[t]
+\centering
+\caption{Benchmark and adaptation settings.}
+\label{tab:setup}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{2.3cm}p{6.0cm}@{}}
+\toprule
+Item & Value \\
+\midrule
+Carrier frequency & 2.4 GHz \\
+BS / UE antennas & 32 / 1 \\
+Subcarriers & 300 UL / 150 guard / 300 DL, 30 kHz \\
+UL--DL center gap & 13.5 MHz \\
+Input / output & 16 past UL / 4 future DL snapshots, 2.5 ms apart \\
+Channel models & 3GPP CDL-A to CDL-E (A--C NLOS, D--E LOS) \\
+Training conditions & CDL-A, C, D $\times$ 30, 100, 300 ns $\times$ 1, 10, 30 m/s \\
+Input SNR (ours) & 10 dB \\
+\midrule
+Adapted parameters & ARL only: 14.4\,M of 38.6\,M (37\%) \\
+Recipe & Adam, 30 steps, learning rate $10^{-4}$ (whole model: $3\cdot10^{-5}$) \\
+Reports / scoring & $k$ reports drawn from samples 0--39; scored on samples 50--99 \\
+Switch & adapt only if the frozen NMSE on the $k$ reports $> 0.54$ \\
+\bottomrule
+\end{tabular}
+\end{table}

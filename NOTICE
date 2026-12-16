@@ -1,0 +1,15 @@
+fdd-csi-frequency-map
+Copyright 2026 The fdd-csi-frequency-map authors
+
+This project builds on CSI-4CAST (https://github.com/AI4OPT/CSI-4CAST), Copyright the CSI-4CAST authors,
+licensed under the Apache License, Version 2.0. CSI-4CAST's code is NOT included here; it is used as a
+separate, unmodified checkout. The files results/published_generalization_all.csv and
+results/published_bump_stats.csv are derived from result files published in the CSI-4CAST repository
+(z_artifacts/outputs/testing/...). The UL-head checkpoints in checkpoints/ were initialized from the
+output layer of the published CSI-4CAST FDD model and then trained by us.
+
+Please cite the CSI-4CAST paper when using this work:
+  S. Cheng, R. Zandehshahvar, H. Zhao, D. A. Garcia-Ulloa, A. Villena-Rodriguez, C. N. Manchon,
+  P. Van Hentenryck, "CSI-4CAST: A Hybrid Deep Learning Model for CSI Prediction with Comprehensive
+  Robustness and Generalization Testing", IEEE Transactions on Machine Learning in Communications and
+  Networking, 2026 (arXiv:2510.12996).

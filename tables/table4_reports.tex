@@ -1,0 +1,24 @@
+% made by analysis/make_tables.py from results/ - do not edit by hand; re-run the script instead
+\begin{table*}[t]
+\centering
+\caption{Repair with $k$ downlink reports, adapting only the ARL (gain in dB on held-out samples, with the switch).}
+\label{tab:reports}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccccccc}
+\toprule
+Scenario & Failure & NMSE & $k{=}1$ & $k{=}5$ & Worst @5 & $k{=}40$ & NMSE @5 & Whole @5 & No switch @5 \\
+\midrule
+A$\cdot$200 & frequency & 1.92 & +1.74 & \textbf{+4.25} & +3.58 & +5.27 & 0.73 & +5.41 & +4.25 \\
+A$\cdot$400 & frequency & 2.72 & +3.34 & \textbf{+4.50} & +4.35 & +4.70 & 0.97 & +5.15 & +4.50 \\
+B$\cdot$100 & mixed & 1.35 & +0.37 & \textbf{+1.21} & +0.83 & +2.07 & 1.03 & +1.23 & +1.21 \\
+A$\cdot$100$\cdot$3 & frequency (mild) & 0.40 & +0.00 & \textbf{+0.00} & +0.00 & +0.00 & 0.40 & +0.00 & +1.81 \\
+E$\cdot$100 & mild & 0.06 & +0.00 & \textbf{+0.00} & +0.00 & +0.00 & 0.06 & +0.00 & +0.46 \\
+A$\cdot$50 & mild & 0.36 & +0.00 & \textbf{+0.00} & +0.00 & +0.00 & 0.36 & +0.00 & $-$0.42 \\
+A$\cdot$100$\cdot$45 & time & 0.87 & $-$0.39 & \textbf{$-$0.20} & $-$0.38 & +0.33 & 0.91 & $-$0.23 & $-$0.88 \\
+A$\cdot$30 & known & 0.25 & +0.00 & \textbf{+0.00} & +0.00 & +0.00 & 0.25 & +0.00 & $-$1.48 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\linewidth}{\scriptsize Mean of 3 random draws of which samples report. Switch: adapt only if the frozen NMSE on the reports exceeds 0.54 (twice the published average). NMSE: frozen model, and after adaptation with 5 reports (with the switch); for comparison, the median NMSE over the 27 training conditions is 0.17 (Table~\ref{tab:split}). Whole = all parameters adapted. Last column: without the switch.}
+\end{table*}

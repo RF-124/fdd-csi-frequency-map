@@ -1,0 +1,39 @@
+
+FEW-SHOT STUDY - VERDICT (tests written before the run)
+========================================================================
+Gains in dB on held-out samples, mean over draws. 'whole@5' = whole model with 5 reports.
+MAIN METHOD = adapt only if the frozen DL error on the reports > 0.54 (switch decided 27 Nov before the run).
+
+--- MAIN METHOD (with switch) ---
+scenario      type    5 reports  worst draw  40 reports  whole@5  switch on@5  room?
+A-50-10       new        +0.00       +0.00       +0.00    +0.00          0%   -
+A-200-10      new        +4.25       +3.58       +5.27    +5.41        100%   yes
+A-400-10      new        +4.50       +4.35       +4.70    +5.15        100%   yes
+A-100-3       new        +0.00       +0.00       +0.00    +0.00          0%   -
+A-100-45      new        -0.20       -0.38       +0.33    -0.23         67%   -
+B-100-10      new        +1.21       +0.83       +2.07    +1.23        100%   yes
+E-100-10      new        +0.00       +0.00       +0.00    +0.00          0%   -
+A-30-10       known      +0.00       +0.00       +0.00    +0.00          0%   -
+
+T1 A few reports are enough : FAIL  (3 of 3 room scenarios reach half of the 40-report gain; need >= 4)
+T2 Reliable                 : PASS  (worst single draw at 5 reports in room scenarios: +0.83 dB; need >= 0, i.e. never worse than no adaptation)
+T3 Safe (known condition)   : PASS  (+0.00 dB; need >= -0.30)
+T4 Partial (ARL) is enough  : PASS  (median ARL/whole ratio 0.87; need >= 0.70)
+
+OVERALL: T1 or T2 failed -> the 'few reports' claim does not hold: thesis only.
+
+--- FOR COMPARISON: always adapt (no switch) ---
+scenario      type    5 reports  worst draw  40 reports  whole@5  switch on@5  room?
+A-50-10       new        -0.42       -1.07       +0.97    +0.30        100%   -
+A-200-10      new        +4.25       +3.58       +5.27    +5.41        100%   yes
+A-400-10      new        +4.50       +4.35       +4.70    +5.15        100%   yes
+A-100-3       new        +1.81       +0.07       +3.81    +2.38        100%   yes
+A-100-45      new        -0.88       -2.06       +0.33    -0.95        100%   -
+B-100-10      new        +1.21       +0.83       +2.07    +1.23        100%   yes
+E-100-10      new        +0.46       +0.18       +1.01    +0.90        100%   yes
+A-30-10       known      -1.48       -2.20       -0.44    -1.27        100%   -
+
+T1 A few reports are enough : FAIL  (3 of 5 room scenarios reach half of the 40-report gain; need >= 4)
+T2 Reliable                 : PASS  (worst single draw at 5 reports in room scenarios: +0.07 dB; need >= 0, i.e. never worse than no adaptation)
+T3 Safe (known condition)   : FAIL  (-1.48 dB; need >= -0.30)
+T4 Partial (ARL) is enough  : PASS  (median ARL/whole ratio 0.79; need >= 0.70)

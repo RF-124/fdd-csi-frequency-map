@@ -1,0 +1,22 @@
+% made by analysis/make_tables.py from results/ - do not edit by hand; re-run the script instead
+\begin{table}[t]
+\centering
+\caption{Repair with realistic downlink reports (gain in dB, with the switch).}
+\label{tab:realistic}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccc}
+\toprule
+Scenario & Perfect & Noisy & Comp.\ 32 & Comp.\ 16 \\
+\midrule
+A$\cdot$200 & +4.25 & +4.21 & +4.28 & +4.20 \\
+A$\cdot$400 & +4.50 & +4.50 & +4.49 & +4.46 \\
+B$\cdot$100 & +1.21 & +1.16 & +1.37 & +1.50 \\
+A$\cdot$30 & +0.00 & +0.00 & +0.00 & +0.00 \\
+\midrule
+Report NMSE (dB) & -- & $-$8.0 & $-$9.6 & $-$7.0 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\linewidth}{\scriptsize $k=5$ reports, same draws as Table~\ref{tab:reports}. Noisy: true DL plus estimation noise at 10 dB SNR. Comp.\ 32 / 16: only the 32 / 16 strongest of 9,600 angle--delay coefficients per snapshot are kept (300$\times$ / 600$\times$ compression). The switch also sees only these reports; scoring is always against the true DL. Last row: mean report error against the true DL over A$\cdot$200, A$\cdot$400 and B$\cdot$100.}
+\end{table}

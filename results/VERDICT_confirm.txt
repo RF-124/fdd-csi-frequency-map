@@ -1,0 +1,17 @@
+CONFIRMATION TEST OF THE REPAIR - VERDICT (rule fixed 2026-11-30 before the run; see fdd_freqmap/confirm_repair.py)
+==============================================================================
+Gains in dB on held-out samples (samples 50-99), mean of the draws. Switch: adapt only if the frozen NMSE on
+the k reports > 0.54. 'no sw.' = always adapt (recorded, not part of the rule).
+
+scenario    frozen NMSE switch on@5  5 rep.   worst  40 rep.   share  NMSE@5  5 rep. no sw.  eligible?
+C-200-10          1.053        3/3    +2.11   +1.97    +2.75     77%    0.65          +2.11  yes
+C-400-10          1.748        3/3    +2.74   +2.70    +2.73    101%    0.93          +2.74  yes
+A-200-1           1.738        3/3    +4.78   +4.58    +4.92     97%    0.58          +4.78  yes
+A-400-1           2.400        3/3    +4.01   +3.95    +4.12     97%    0.95          +4.01  yes
+A-200-30          1.553        3/3    +2.88   +2.74    +3.29     87%    0.80          +2.88  yes
+A-400-30          2.409        3/3    +3.46   +3.32    +3.76     92%    1.09          +3.46  yes
+
+C1 Enough  : PASS  (6 of 6 eligible scenarios reach half of the 40-report gain; need >= 4)
+C2 Reliable: PASS  (worst single 5-report draw +1.97 dB; need >= 0)
+
+OVERALL: PASS

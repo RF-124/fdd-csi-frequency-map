@@ -1,0 +1,391 @@
+{
+  "settings": {
+    "only": "B-100-10,A-200-10,A-400-10",
+    "ks": "1,2,5",
+    "draws": 3,
+    "steps": 30,
+    "snr": 10.0,
+    "chunk": 4,
+    "ckpt": "ul_head_all27.pt",
+    "out": "week4_ul_picks_reports.json",
+    "device": "cuda",
+    "tiny": false
+  },
+  "results": [
+    {
+      "cm": "B",
+      "ds_ns": 100,
+      "ms": 10,
+      "frozen_dl": 1.3512665140628815,
+      "rank_corr_ul_dl": 0.04090056285178234,
+      "runs": [
+        {
+          "k": 1,
+          "choice": "ul_top",
+          "labelled": [
+            8
+          ],
+          "gain_db": -0.41694334794723886
+        },
+        {
+          "k": 1,
+          "choice": "random0",
+          "labelled": [
+            35
+          ],
+          "gain_db": -0.6122033905331878
+        },
+        {
+          "k": 1,
+          "choice": "random1",
+          "labelled": [
+            1
+          ],
+          "gain_db": 0.5988850163996545
+        },
+        {
+          "k": 1,
+          "choice": "random2",
+          "labelled": [
+            32
+          ],
+          "gain_db": 1.1182839314066606
+        },
+        {
+          "k": 2,
+          "choice": "ul_top",
+          "labelled": [
+            8,
+            33
+          ],
+          "gain_db": 0.33049073685418817
+        },
+        {
+          "k": 2,
+          "choice": "random0",
+          "labelled": [
+            35,
+            0
+          ],
+          "gain_db": -0.36740909292806734
+        },
+        {
+          "k": 2,
+          "choice": "random1",
+          "labelled": [
+            1,
+            4
+          ],
+          "gain_db": 0.7613770330256389
+        },
+        {
+          "k": 2,
+          "choice": "random2",
+          "labelled": [
+            32,
+            0
+          ],
+          "gain_db": 0.8631224366647011
+        },
+        {
+          "k": 5,
+          "choice": "ul_top",
+          "labelled": [
+            8,
+            33,
+            11,
+            37,
+            23
+          ],
+          "gain_db": 1.4102596573738961
+        },
+        {
+          "k": 5,
+          "choice": "random0",
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "gain_db": 0.8343774553147046
+        },
+        {
+          "k": 5,
+          "choice": "random1",
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "gain_db": 1.2655850149073675
+        },
+        {
+          "k": 5,
+          "choice": "random2",
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "gain_db": 1.5269755092828385
+        }
+      ]
+    },
+    {
+      "cm": "A",
+      "ds_ns": 200,
+      "ms": 10,
+      "frozen_dl": 1.919547860622406,
+      "rank_corr_ul_dl": -0.2632270168855535,
+      "runs": [
+        {
+          "k": 1,
+          "choice": "ul_top",
+          "labelled": [
+            25
+          ],
+          "gain_db": -0.796050227421373
+        },
+        {
+          "k": 1,
+          "choice": "random0",
+          "labelled": [
+            35
+          ],
+          "gain_db": 2.794748924704545
+        },
+        {
+          "k": 1,
+          "choice": "random1",
+          "labelled": [
+            1
+          ],
+          "gain_db": 0.6268756448947115
+        },
+        {
+          "k": 1,
+          "choice": "random2",
+          "labelled": [
+            32
+          ],
+          "gain_db": 1.7936276381913567
+        },
+        {
+          "k": 2,
+          "choice": "ul_top",
+          "labelled": [
+            25,
+            14
+          ],
+          "gain_db": 0.2766568898985966
+        },
+        {
+          "k": 2,
+          "choice": "random0",
+          "labelled": [
+            35,
+            0
+          ],
+          "gain_db": 2.467076238678692
+        },
+        {
+          "k": 2,
+          "choice": "random1",
+          "labelled": [
+            1,
+            4
+          ],
+          "gain_db": 1.439199200752243
+        },
+        {
+          "k": 2,
+          "choice": "random2",
+          "labelled": [
+            32,
+            0
+          ],
+          "gain_db": 1.6371251857173343
+        },
+        {
+          "k": 5,
+          "choice": "ul_top",
+          "labelled": [
+            25,
+            14,
+            26,
+            39,
+            33
+          ],
+          "gain_db": 4.305966988645359
+        },
+        {
+          "k": 5,
+          "choice": "random0",
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "gain_db": 4.20371500642778
+        },
+        {
+          "k": 5,
+          "choice": "random1",
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "gain_db": 4.965919089810811
+        },
+        {
+          "k": 5,
+          "choice": "random2",
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "gain_db": 3.57867403832659
+        }
+      ]
+    },
+    {
+      "cm": "A",
+      "ds_ns": 400,
+      "ms": 10,
+      "frozen_dl": 2.719138886928558,
+      "rank_corr_ul_dl": -0.08067542213883683,
+      "runs": [
+        {
+          "k": 1,
+          "choice": "ul_top",
+          "labelled": [
+            3
+          ],
+          "gain_db": 3.181994739630194
+        },
+        {
+          "k": 1,
+          "choice": "random0",
+          "labelled": [
+            35
+          ],
+          "gain_db": 2.9519092928438733
+        },
+        {
+          "k": 1,
+          "choice": "random1",
+          "labelled": [
+            1
+          ],
+          "gain_db": 3.5118846637116494
+        },
+        {
+          "k": 1,
+          "choice": "random2",
+          "labelled": [
+            32
+          ],
+          "gain_db": 3.570774971391824
+        },
+        {
+          "k": 2,
+          "choice": "ul_top",
+          "labelled": [
+            3,
+            2
+          ],
+          "gain_db": 3.734551341994626
+        },
+        {
+          "k": 2,
+          "choice": "random0",
+          "labelled": [
+            35,
+            0
+          ],
+          "gain_db": 3.533151897988634
+        },
+        {
+          "k": 2,
+          "choice": "random1",
+          "labelled": [
+            1,
+            4
+          ],
+          "gain_db": 4.215924566673384
+        },
+        {
+          "k": 2,
+          "choice": "random2",
+          "labelled": [
+            32,
+            0
+          ],
+          "gain_db": 3.907207927428812
+        },
+        {
+          "k": 5,
+          "choice": "ul_top",
+          "labelled": [
+            3,
+            2,
+            37,
+            39,
+            35
+          ],
+          "gain_db": 3.9621727909785935
+        },
+        {
+          "k": 5,
+          "choice": "random0",
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "gain_db": 4.350539750744125
+        },
+        {
+          "k": 5,
+          "choice": "random1",
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "gain_db": 4.5623470830208355
+        },
+        {
+          "k": 5,
+          "choice": "random2",
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "gain_db": 4.5739217568144825
+        }
+      ]
+    }
+  ]
+}

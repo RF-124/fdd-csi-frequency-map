@@ -1,0 +1,71 @@
+check,scenario,group,cases,worse_than_both_pct,median_extra_db,median_nmse
+per_snr,FDD,snr 0 dB,45,75.55555555555556,0.9840981629090164,
+per_snr,FDD,snr 5 dB,45,75.55555555555556,1.509544081562464,
+per_snr,FDD,snr 10 dB,45,75.55555555555556,1.5500773806539683,
+per_snr,FDD,snr 15 dB,45,77.77777777777779,1.6552226814821211,
+per_snr,FDD,snr 20 dB,45,80.0,2.0947433908468462,
+per_snr,FDD,snr 25 dB,45,77.77777777777779,2.1029907597481428,
+all_speeds,FDD,5 learned models,1530,77.25490196078432,,
+per_speed,FDD,1 m/s,90,82.22222222222221,,
+per_speed,FDD,3 m/s,90,77.77777777777779,,
+per_speed,FDD,6 m/s,90,77.77777777777779,,
+per_speed,FDD,9 m/s,90,90.0,,
+per_speed,FDD,10 m/s,90,78.88888888888889,,
+per_speed,FDD,12 m/s,90,77.77777777777779,,
+per_speed,FDD,15 m/s,90,78.88888888888889,,
+per_speed,FDD,18 m/s,90,72.22222222222221,,
+per_speed,FDD,21 m/s,90,68.88888888888889,,
+per_speed,FDD,24 m/s,90,71.11111111111111,,
+per_speed,FDD,27 m/s,90,83.33333333333334,,
+per_speed,FDD,30 m/s,90,70.0,,
+per_speed,FDD,33 m/s,90,72.22222222222221,,
+per_speed,FDD,36 m/s,90,77.77777777777779,,
+per_speed,FDD,39 m/s,90,70.0,,
+per_speed,FDD,42 m/s,90,88.88888888888889,,
+per_speed,FDD,45 m/s,90,75.55555555555556,,
+per_snr,TDD,snr 0 dB,45,37.77777777777778,-0.22229038692230318,
+per_snr,TDD,snr 5 dB,45,40.0,-0.1843357619236521,
+per_snr,TDD,snr 10 dB,45,37.77777777777778,-0.20186280809256196,
+per_snr,TDD,snr 15 dB,45,37.77777777777778,-0.2972019168112787,
+per_snr,TDD,snr 20 dB,45,37.77777777777778,-0.28571133118082237,
+per_snr,TDD,snr 25 dB,45,37.77777777777778,-0.3097883818024041,
+all_speeds,TDD,5 learned models,1530,39.54248366013072,,
+per_speed,TDD,1 m/s,90,51.11111111111111,,
+per_speed,TDD,3 m/s,90,58.88888888888889,,
+per_speed,TDD,6 m/s,90,46.666666666666664,,
+per_speed,TDD,9 m/s,90,71.11111111111111,,
+per_speed,TDD,10 m/s,90,43.333333333333336,,
+per_speed,TDD,12 m/s,90,42.22222222222222,,
+per_speed,TDD,15 m/s,90,38.88888888888889,,
+per_speed,TDD,18 m/s,90,38.88888888888889,,
+per_speed,TDD,21 m/s,90,14.444444444444443,,
+per_speed,TDD,24 m/s,90,42.22222222222222,,
+per_speed,TDD,27 m/s,90,40.0,,
+per_speed,TDD,30 m/s,90,20.0,,
+per_speed,TDD,33 m/s,90,41.11111111111111,,
+per_speed,TDD,36 m/s,90,34.44444444444444,,
+per_speed,TDD,39 m/s,90,13.333333333333334,,
+per_speed,TDD,42 m/s,90,41.11111111111111,,
+per_speed,TDD,45 m/s,90,34.44444444444444,,
+nlos_fdd_above_tdd,FDD-TDD,CSI-4CAST,36,100.0,,
+nlos_fdd_above_tdd,FDD-TDD,LLM4CP,36,100.0,,
+nlos_fdd_above_tdd,FDD-TDD,RNN,36,100.0,,
+nlos_fdd_above_tdd,FDD-TDD,STEMGNN,36,100.0,,
+nlos_fdd_above_tdd,FDD-TDD,CNN,36,55.55555555555556,,
+los_fdd_above_tdd,FDD-TDD,CSI-4CAST,18,61.111111111111114,,
+los_fdd_above_tdd,FDD-TDD,LLM4CP,18,100.0,,
+los_fdd_above_tdd,FDD-TDD,RNN,18,66.66666666666666,,
+los_fdd_above_tdd,FDD-TDD,STEMGNN,18,0.0,,
+los_fdd_above_tdd,FDD-TDD,CNN,18,50.0,,
+wiener_median_nmse,FDD,30 ns,54,,,1.1459765
+wiener_median_nmse,FDD,50 ns,54,,,1.0927224999999998
+wiener_median_nmse,FDD,100 ns,54,,,1.0595215
+wiener_median_nmse,FDD,200 ns,54,,,1.0803605
+wiener_median_nmse,FDD,300 ns,54,,,1.0688819999999999
+wiener_median_nmse,FDD,400 ns,54,,,1.052826
+wiener_median_nmse,TDD,30 ns,54,,,0.9986655
+wiener_median_nmse,TDD,50 ns,54,,,0.932223
+wiener_median_nmse,TDD,100 ns,54,,,0.8787335000000001
+wiener_median_nmse,TDD,200 ns,54,,,0.8555195
+wiener_median_nmse,TDD,300 ns,54,,,0.8662995
+wiener_median_nmse,TDD,400 ns,54,,,0.850292

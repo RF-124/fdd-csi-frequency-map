@@ -1,0 +1,20 @@
+% made by analysis/make_tables.py from results/ - do not edit by hand; re-run the script instead
+\begin{table*}[t]
+\centering
+\caption{Four pre-registered tests of free uplink signals (gains in dB on held-out samples).}
+\label{tab:freeul}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{3.1cm}l}
+\toprule
+Test & Use of the free UL & Result & Reference & Rule (fixed before) & Verdict \\
+\midrule
+(a) UL-only adaptation & adapt the ARL on the UL error & +0.37 / +0.70 dB & oracle +2.31 / +7.18 dB & $\geq +0.5$ dB (B$\cdot$100) & fail \\
+(b) Hybrid & UL error added to 5 DL reports & +0.18 / +0.01 dB extra & DL only +1.17 / +4.51 dB & $\geq +0.5$ dB extra & fail \\
+(c) UL-chosen report & report from the largest-UL-error sample & $-$0.42 / $-$0.80 / +3.18 dB & random +0.37 / +1.74 / +3.34 dB & $\geq +0.5$ dB over random ($k \leq 2$), never below the worst random draw & fail \\
+(d) Detection & feature distance (kNN) & AUROC 0.64, caught 16\% & UL error: 0.82, 22\% & AUROC $\geq 0.8$, caught $\geq 70$\% & fail \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\linewidth}{\scriptsize (a), (b): B$\cdot$100 / A$\cdot$200. (c): one report, B$\cdot$100 / A$\cdot$200 / A$\cdot$400, random = mean of 3 draws; $k$ = 1, 2 and 5 reports were tested. (d): 1,910 test samples, 595 with DL NMSE $>0.54$; false alarms on training conditions 3\% (kNN). Every rule was fixed before its test.}
+\end{table*}

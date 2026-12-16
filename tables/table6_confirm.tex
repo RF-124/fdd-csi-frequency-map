@@ -1,0 +1,22 @@
+% made by analysis/make_tables.py from results/ - do not edit by hand; re-run the script instead
+\begin{table*}[t]
+\centering
+\caption{Confirmation on six fresh frequency-mapping failures (gain in dB with 5 and 40 DL reports, with the switch).}
+\label{tab:confirm}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccccc}
+\toprule
+Scenario & Frozen NMSE & $k{=}5$ & Worst @5 & $k{=}40$ & Share & NMSE @5 & NMSE @40 \\
+\midrule
+C$\cdot$200 & 1.05 & \textbf{+2.11} & +1.97 & +2.75 & 77\% & 0.65 & 0.56 \\
+C$\cdot$400 & 1.75 & \textbf{+2.74} & +2.70 & +2.73 & 101\% & 0.93 & 0.93 \\
+A$\cdot$200$\cdot$1 & 1.74 & \textbf{+4.78} & +4.58 & +4.92 & 97\% & 0.58 & 0.56 \\
+A$\cdot$400$\cdot$1 & 2.40 & \textbf{+4.01} & +3.95 & +4.12 & 97\% & 0.95 & 0.93 \\
+A$\cdot$200$\cdot$30 & 1.55 & \textbf{+2.88} & +2.74 & +3.29 & 87\% & 0.80 & 0.73 \\
+A$\cdot$400$\cdot$30 & 2.41 & \textbf{+3.46} & +3.32 & +3.76 & 92\% & 1.09 & 1.01 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\linewidth}{\scriptsize Pre-registered test: scenarios (CDL-A, CDL-C at the untrained 200 and 400\,ns, trained speeds, not used before) and pass rule fixed before the run. Same method as Table~\ref{tab:reports}; 3 draws; switch on in all 18 draws. Share = 5-report gain / 40-report gain. Verdict: PASS (6 of 6 reach half, all draws positive). For comparison, the median NMSE over the 27 training conditions is 0.17.}
+\end{table*}

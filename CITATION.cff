@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or results, please cite it as below (and the CSI-4CAST paper, see NOTICE)."
+title: "Learned FDD CSI Predictors Memorize the Frequency Map: Why Uplink Signals Cannot Fix Them, and How a Few Downlink Reports Can"
+authors:
+  - family-names: "Ridro"
+    given-names: "MD Rafid Zaman Khan"
+    affiliation: "Bangladesh University of Engineering and Technology (BUET)"
+license: Apache-2.0
+repository-code: "https://github.com/RF-124/fdd-csi-frequency-map"

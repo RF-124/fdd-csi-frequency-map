@@ -1,0 +1,17 @@
+# Everything the code needs apart from PyTorch itself. Install PyTorch FIRST (see README.md, "Setup"), then:
+#     pip install -r requirements.txt
+# Tested: Python 3.12 + PyTorch 2.6.0 (CUDA 12.4) on Windows 11 (full list: docs/tested_environment.txt), and a
+# fresh environment with Python 3.13 + PyTorch 2.6.0 (CPU) on Linux.
+einops
+lightning
+pytorch-lightning
+tqdm
+transformers==4.37.2
+optuna-integration[pytorch_lightning]
+tabulate
+psutil
+pynvml
+huggingface_hub==0.36.2
+numpy
+pandas
+matplotlib

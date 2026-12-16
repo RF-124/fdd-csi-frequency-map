@@ -1,0 +1,432 @@
+{
+  "settings": {
+    "only": "A-200-10,A-400-10,B-100-10,A-30-10",
+    "variants": "noisy10,comp32,comp16",
+    "k": 5,
+    "draws": 3,
+    "steps": 30,
+    "snr": 10.0,
+    "chunk": 4,
+    "out": "week5_realistic_reports.json",
+    "device": "cuda",
+    "tiny": false
+  },
+  "results": [
+    {
+      "scenario": "A-200-10",
+      "frozen_dl": 1.919547860622406,
+      "report_quality_db": {
+        "noisy10": -7.910928522946367,
+        "comp32": -10.888551443859422,
+        "comp16": -8.278656781184392
+      },
+      "runs": [
+        {
+          "draw": 0,
+          "variant": "perfect",
+          "gain_db": 4.203160268799854,
+          "switch_on": true,
+          "gain_always_db": 4.203160268799854
+        },
+        {
+          "draw": 0,
+          "variant": "noisy10",
+          "gain_db": 4.1281637632719885,
+          "gain_always_db": 4.1281637632719885,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.313986897468567
+        },
+        {
+          "draw": 0,
+          "variant": "comp32",
+          "gain_db": 4.316080411577486,
+          "gain_always_db": 4.316080411577486,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.5679567337036133
+        },
+        {
+          "draw": 0,
+          "variant": "comp16",
+          "gain_db": 4.116587683822217,
+          "gain_always_db": 4.116587683822217,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.6899786114692688
+        },
+        {
+          "draw": 1,
+          "variant": "perfect",
+          "gain_db": 4.966115017160693,
+          "switch_on": true,
+          "gain_always_db": 4.966115017160693
+        },
+        {
+          "draw": 1,
+          "variant": "noisy10",
+          "gain_db": 4.972581167799872,
+          "gain_always_db": 4.972581167799872,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.3794671773910523
+        },
+        {
+          "draw": 1,
+          "variant": "comp32",
+          "gain_db": 4.735641314040496,
+          "gain_always_db": 4.735641314040496,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.5995653510093688
+        },
+        {
+          "draw": 1,
+          "variant": "comp16",
+          "gain_db": 4.547343821731287,
+          "gain_always_db": 4.547343821731287,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.742858648300171
+        },
+        {
+          "draw": 2,
+          "variant": "perfect",
+          "gain_db": 3.5788432750914647,
+          "switch_on": true,
+          "gain_always_db": 3.5788432750914647
+        },
+        {
+          "draw": 2,
+          "variant": "noisy10",
+          "gain_db": 3.5302806281512407,
+          "gain_always_db": 3.5302806281512407,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.4017465353012084
+        },
+        {
+          "draw": 2,
+          "variant": "comp32",
+          "gain_db": 3.7975343131014534,
+          "gain_always_db": 3.7975343131014534,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.5319993495941162
+        },
+        {
+          "draw": 2,
+          "variant": "comp16",
+          "gain_db": 3.9292412369354137,
+          "gain_always_db": 3.9292412369354137,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.6120391488075256
+        }
+      ]
+    },
+    {
+      "scenario": "A-400-10",
+      "frozen_dl": 2.719138886928558,
+      "report_quality_db": {
+        "noisy10": -8.167269406340766,
+        "comp32": -9.303499740917298,
+        "comp16": -7.0213523472351005
+      },
+      "runs": [
+        {
+          "draw": 0,
+          "variant": "perfect",
+          "gain_db": 4.350532606342582,
+          "switch_on": true,
+          "gain_always_db": 4.350532606342582
+        },
+        {
+          "draw": 0,
+          "variant": "noisy10",
+          "gain_db": 4.339537385833296,
+          "gain_always_db": 4.339537385833296,
+          "switch_on": true,
+          "frozen_err_on_reports": 2.57808141708374
+        },
+        {
+          "draw": 0,
+          "variant": "comp32",
+          "gain_db": 4.337588244333507,
+          "gain_always_db": 4.337588244333507,
+          "switch_on": true,
+          "frozen_err_on_reports": 2.860492134094238
+        },
+        {
+          "draw": 0,
+          "variant": "comp16",
+          "gain_db": 4.326173493457988,
+          "gain_always_db": 4.326173493457988,
+          "switch_on": true,
+          "frozen_err_on_reports": 2.9198966026306152
+        },
+        {
+          "draw": 1,
+          "variant": "perfect",
+          "gain_db": 4.562335460642016,
+          "switch_on": true,
+          "gain_always_db": 4.562335460642016
+        },
+        {
+          "draw": 1,
+          "variant": "noisy10",
+          "gain_db": 4.576458530934068,
+          "gain_always_db": 4.576458530934068,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.9429564237594605
+        },
+        {
+          "draw": 1,
+          "variant": "comp32",
+          "gain_db": 4.58340931063248,
+          "gain_always_db": 4.58340931063248,
+          "switch_on": true,
+          "frozen_err_on_reports": 2.1106967687606812
+        },
+        {
+          "draw": 1,
+          "variant": "comp16",
+          "gain_db": 4.5328972629115585,
+          "gain_always_db": 4.5328972629115585,
+          "switch_on": true,
+          "frozen_err_on_reports": 2.1342565536499025
+        },
+        {
+          "draw": 2,
+          "variant": "perfect",
+          "gain_db": 4.573963299923467,
+          "switch_on": true,
+          "gain_always_db": 4.573963299923467
+        },
+        {
+          "draw": 2,
+          "variant": "noisy10",
+          "gain_db": 4.576653902727834,
+          "gain_always_db": 4.576653902727834,
+          "switch_on": true,
+          "frozen_err_on_reports": 2.605422258377075
+        },
+        {
+          "draw": 2,
+          "variant": "comp32",
+          "gain_db": 4.5571914779704406,
+          "gain_always_db": 4.5571914779704406,
+          "switch_on": true,
+          "frozen_err_on_reports": 2.9652453899383544
+        },
+        {
+          "draw": 2,
+          "variant": "comp16",
+          "gain_db": 4.526846377326145,
+          "gain_always_db": 4.526846377326145,
+          "switch_on": true,
+          "frozen_err_on_reports": 3.127894735336304
+        }
+      ]
+    },
+    {
+      "scenario": "B-100-10",
+      "frozen_dl": 1.3512665140628815,
+      "report_quality_db": {
+        "noisy10": -7.871816637760789,
+        "comp32": -8.66881674729112,
+        "comp16": -5.777341059717571
+      },
+      "runs": [
+        {
+          "draw": 0,
+          "variant": "perfect",
+          "gain_db": 0.8338614719086587,
+          "switch_on": true,
+          "gain_always_db": 0.8338614719086587
+        },
+        {
+          "draw": 0,
+          "variant": "noisy10",
+          "gain_db": 0.7884186322480075,
+          "gain_always_db": 0.7884186322480075,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.0256028771400452
+        },
+        {
+          "draw": 0,
+          "variant": "comp32",
+          "gain_db": 1.0512825751652726,
+          "gain_always_db": 1.0512825751652726,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.1157897472381593
+        },
+        {
+          "draw": 0,
+          "variant": "comp16",
+          "gain_db": 1.1635952786325232,
+          "gain_always_db": 1.1635952786325232,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.208838200569153
+        },
+        {
+          "draw": 1,
+          "variant": "perfect",
+          "gain_db": 1.2653979855621247,
+          "switch_on": true,
+          "gain_always_db": 1.2653979855621247
+        },
+        {
+          "draw": 1,
+          "variant": "noisy10",
+          "gain_db": 1.260493161914105,
+          "gain_always_db": 1.260493161914105,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.310731053352356
+        },
+        {
+          "draw": 1,
+          "variant": "comp32",
+          "gain_db": 1.426000158690595,
+          "gain_always_db": 1.426000158690595,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.504076600074768
+        },
+        {
+          "draw": 1,
+          "variant": "comp16",
+          "gain_db": 1.659335185797154,
+          "gain_always_db": 1.659335185797154,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.8736254215240478
+        },
+        {
+          "draw": 2,
+          "variant": "perfect",
+          "gain_db": 1.5264634672218664,
+          "switch_on": true,
+          "gain_always_db": 1.5264634672218664
+        },
+        {
+          "draw": 2,
+          "variant": "noisy10",
+          "gain_db": 1.4446534652983645,
+          "gain_always_db": 1.4446534652983645,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.2284634590148926
+        },
+        {
+          "draw": 2,
+          "variant": "comp32",
+          "gain_db": 1.6420960731555292,
+          "gain_always_db": 1.6420960731555292,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.4449579954147338
+        },
+        {
+          "draw": 2,
+          "variant": "comp16",
+          "gain_db": 1.6646173948761986,
+          "gain_always_db": 1.6646173948761986,
+          "switch_on": true,
+          "frozen_err_on_reports": 1.5744882702827454
+        }
+      ]
+    },
+    {
+      "scenario": "A-30-10",
+      "frozen_dl": 0.24617352947592736,
+      "report_quality_db": {
+        "noisy10": -4.943651546145846,
+        "comp32": -13.029728050880465,
+        "comp16": -9.31016502382689
+      },
+      "runs": [
+        {
+          "draw": 0,
+          "variant": "perfect",
+          "gain_db": 0.0,
+          "switch_on": false,
+          "gain_always_db": -0.9901680013706455
+        },
+        {
+          "draw": 0,
+          "variant": "noisy10",
+          "gain_db": 0.0,
+          "gain_always_db": -1.0459158738208387,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.2583006680011749
+        },
+        {
+          "draw": 0,
+          "variant": "comp32",
+          "gain_db": 0.0,
+          "gain_always_db": -0.781835810677638,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.1894776314496994
+        },
+        {
+          "draw": 0,
+          "variant": "comp16",
+          "gain_db": 0.0,
+          "gain_always_db": -0.5370928482770356,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.4023780256509781
+        },
+        {
+          "draw": 1,
+          "variant": "perfect",
+          "gain_db": 0.0,
+          "switch_on": false,
+          "gain_always_db": -1.2394836325553715
+        },
+        {
+          "draw": 1,
+          "variant": "noisy10",
+          "gain_db": 0.0,
+          "gain_always_db": -1.529103423751061,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.28018980622291567
+        },
+        {
+          "draw": 1,
+          "variant": "comp32",
+          "gain_db": 0.0,
+          "gain_always_db": -1.4389895996115705,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.20208485126495362
+        },
+        {
+          "draw": 1,
+          "variant": "comp16",
+          "gain_db": 0.0,
+          "gain_always_db": -1.214725023207702,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.2374374359846115
+        },
+        {
+          "draw": 2,
+          "variant": "perfect",
+          "gain_db": 0.0,
+          "switch_on": false,
+          "gain_always_db": -2.2001833054039297
+        },
+        {
+          "draw": 2,
+          "variant": "noisy10",
+          "gain_db": 0.0,
+          "gain_always_db": -2.194379667949046,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.30428695380687715
+        },
+        {
+          "draw": 2,
+          "variant": "comp32",
+          "gain_db": 0.0,
+          "gain_always_db": -2.2596058976170412,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.21644347608089448
+        },
+        {
+          "draw": 2,
+          "variant": "comp16",
+          "gain_db": 0.0,
+          "gain_always_db": -2.0025108423021623,
+          "switch_on": false,
+          "frozen_err_on_reports": 0.25481316447257996
+        }
+      ]
+    }
+  ]
+}
