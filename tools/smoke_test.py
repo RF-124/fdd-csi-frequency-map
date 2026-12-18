@@ -36,6 +36,7 @@ SMALL = {
     "12": "--tiny --only A-200-10,A-30-10 --ks 1 --full-at 1 --draws 1 --steps 1",
     "13": "--tiny --only A-200-10,A-30-10 --k 1 --draws 1 --steps 1",
     "14": "--tiny --only C-200-10 --ks 5 --draws 1 --steps 1",
+    "15": "--tiny --only A-200-10 --draws 1 --steps 1",
 }
 
 

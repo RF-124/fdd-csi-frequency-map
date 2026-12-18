@@ -27,6 +27,7 @@ Conventions used throughout:
 | 12 | Main few-report study (8 scenarios, switch) | `12` | T1 **FAIL** (technicality), T2–T4 **PASS** |
 | 13 | Realistic (noisy / compressed) reports | `13` | R1–R3 **PASS** |
 | 14 | Confirmation on 6 fresh scenarios (pre-registered) | `14` | C1–C2 **PASS** |
+| 15 | Spectral efficiency of the 5-report repair (additional, not pre-registered) | `15` | no rule; SE up in 6 of 9 failures, down in the 3 CDL-A cases at 400 ns |
 | – | Published-results analysis (exploratory) | `analysis/` | strong effect for 3 of 5 models |
 
 ---
@@ -208,6 +209,33 @@ Conventions used throughout:
 - **Verdict:** C1 **PASS** (6 of 6), C2 **PASS** (worst draw +1.97 dB) → **PASS**. The switch turned on in all 18 draws, and the diagnosis correctly predicted a failure in all 6 conditions (frozen NMSE 1.05–2.41, i.e. 6–14× the training-condition median of 0.17).
 - **Limit (recorded, not part of the rule):** after 5 reports the NMSE is still 0.58–1.09 (0.56–1.01 with 40 reports): the reports cut the error by 2–5 dB but do not restore in-distribution accuracy. A few reports cannot re-learn the frequency map; consistent with the diagnosis.
 - **Files:** `results/week6_confirm_repair.json`, `results/VERDICT_confirm.txt`.
+
+## 15. Spectral efficiency of the 5-report repair (additional evaluation, not pre-registered)
+
+- **Script:** `experiments/15_spectral_efficiency.py` (logic in `fdd_freqmap/spectral_efficiency.py`). 92 min (14 scenarios × 3 draws).
+- **Why (added 18 Dec, after the paper's results):** the repair lowers the NMSE by 2–5 dB but leaves it at 0.58–1.09. Does that help the link?
+- **Method:** the stored k = 5 ARL adaptations of experiments 12 and 14 re-run exactly (same data, noise seed, report samples and recipe). Every draw reproduced the stored held-out NMSE (largest difference 0.036 %). Scored by the authors' own SE metric (`src/cp/loss/loss.py`, `SELoss(SNR=10)` on the denormalized channels, as in their test): log2(1 + |hᴴĥ|² / (‖ĥ‖²σ²)), averaged over subcarriers, the 4 predicted steps, held-out samples 50–99 and 3 draws, i.e. the rate of a beamformer pointed along the predicted channel ĥ, evaluated on the true channel h. With the switch (switch off = frozen model). No pass/fail rule.
+- **Result (SE in bit/s/Hz; gap closed = (SE after 5 − frozen) / (perfect − frozen)):**
+
+| Scenario | Frozen NMSE | NMSE after 5 | SE frozen | SE after 5 | SE perfect CSI | Gap closed | Switch on |
+|---|---|---|---|---|---|---|---|
+| A-200-10 | 1.92 | 0.73 | 7.33 | 7.58 | 8.18 | 29 % | 3/3 |
+| A-400-10 | 2.72 | 0.97 | 7.09 | 6.94 | 8.13 | −15 % | 3/3 |
+| B-100-10 | 1.35 | 1.03 | 5.56 | 6.08 | 8.19 | 20 % | 3/3 |
+| A-100-3 | 0.40 | 0.40 | 7.81 | 7.81 | 8.25 | 0 % | 0/3 |
+| E-100-10 | 0.06 | 0.06 | 8.24 | 8.24 | 8.30 | 0 % | 0/3 |
+| A-50-10 | 0.36 | 0.36 | 8.06 | 8.06 | 8.32 | 0 % | 0/3 |
+| A-100-45 | 0.87 | 0.91 | 6.83 | 6.85 | 8.06 | 2 % | 2/3 |
+| A-30-10 | 0.25 | 0.25 | 7.92 | 7.92 | 8.08 | 0 % | 0/3 |
+| C-200-10 | 1.05 | 0.65 | 6.54 | 7.43 | 8.34 | 50 % | 3/3 |
+| C-400-10 | 1.75 | 0.93 | 5.50 | 6.06 | 8.26 | 20 % | 3/3 |
+| A-200-1 | 1.74 | 0.58 | 7.41 | 7.73 | 8.25 | 38 % | 3/3 |
+| A-400-1 | 2.40 | 0.95 | 7.23 | 7.01 | 8.20 | −23 % | 3/3 |
+| A-200-30 | 1.55 | 0.80 | 7.44 | 7.48 | 8.28 | 5 % | 3/3 |
+| A-400-30 | 2.41 | 1.09 | 7.11 | 6.76 | 8.14 | −34 % | 3/3 |
+
+- **Reading:** in 6 of the 9 frequency-mapping failures the SE rises by +0.04 to +0.90 bit/s/Hz (5–50 % of the gap to perfect CSI). In the 3 CDL-A scenarios at 400 ns it falls by 0.15–0.35 bit/s/Hz (9 of the 27 failure draws end below the frozen model, all of them at 400 ns), although the NMSE improves there by 3.5–4.5 dB. This SE depends only on the direction of the predicted channel in each subcarrier, not on its magnitude or common phase, so the NMSE gains there come mainly from correcting what a beamformer does not use. Without the switch, the mild case A-100-3 would gain +0.23 bit/s/Hz and the known A-30 nothing (+0.00).
+- **Files:** `results/spectral_efficiency_k5.json`; table `tables/table7_spectral_efficiency.tex` (made by `analysis/make_tables.py`).
 
 ## Published-results analysis (exploratory)
 

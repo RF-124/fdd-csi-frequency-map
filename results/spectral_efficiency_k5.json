@@ -1,0 +1,1039 @@
+{
+  "settings": {
+    "only": "A-200-10,A-400-10,B-100-10,A-100-45,A-30-10,C-200-10,C-400-10,A-200-1,A-400-1,A-200-30,A-400-30,A-50-10,A-100-3,E-100-10",
+    "k": 5,
+    "draws": 3,
+    "steps": 30,
+    "snr": 10.0,
+    "chunk": 4,
+    "tol": 0.02,
+    "out": "spectral_efficiency_k5.json",
+    "summary_only": false,
+    "device": "cuda",
+    "tiny": false
+  },
+  "results": [
+    {
+      "scenario": "A-200-10",
+      "cm": "A",
+      "ds_ns": 200,
+      "ms": 10,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 1.919547860622406,
+      "se_frozen": 7.3325079774856565,
+      "se_perfect": 8.180635442733765,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 1.3664734363555908,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.3664734363555908,
+          "final_dl": 0.7293631067872047,
+          "gain_db": 4.202551532623458,
+          "se_adapted": 7.5595187568664555,
+          "se_deployed": 7.5595187568664555,
+          "final_dl_stored": 0.7292608815431595,
+          "final_dl_rel_diff": 0.00014017650834215198
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 1.4743085026741027,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.4743085026741027,
+          "final_dl": 0.6118285679817199,
+          "gain_db": 4.965691934315661,
+          "se_adapted": 7.572625598907471,
+          "se_deployed": 7.572625598907471,
+          "final_dl_stored": 0.6117689675092697,
+          "final_dl_rel_diff": 9.742317053591886e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 1.4671573162078857,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.4671573162078857,
+          "final_dl": 0.8420266821980477,
+          "gain_db": 3.5787309130351037,
+          "se_adapted": 7.607251310348511,
+          "se_deployed": 7.607251310348511,
+          "final_dl_stored": 0.8420048972964287,
+          "final_dl_rel_diff": 2.5872654290871e-05
+        }
+      ],
+      "frozen_dl_stored": 1.919547860622406
+    },
+    {
+      "scenario": "A-400-10",
+      "cm": "A",
+      "ds_ns": 400,
+      "ms": 10,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 2.719138886928558,
+      "se_frozen": 7.094859628677368,
+      "se_perfect": 8.12529797554016,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 2.8101919174194334,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.8101919174194334,
+          "final_dl": 0.9985542738437653,
+          "gain_db": 4.350597160429349,
+          "se_adapted": 6.844569578170776,
+          "se_deployed": 6.844569578170776,
+          "final_dl_stored": 0.9985691165924072,
+          "final_dl_rel_diff": 1.4864017317691184e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 2.058326840400696,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.058326840400696,
+          "final_dl": 0.9510558807849884,
+          "gain_db": 4.562253555054775,
+          "se_adapted": 7.040922527313232,
+          "se_deployed": 7.040922527313232,
+          "final_dl_stored": 0.9510379445552826,
+          "final_dl_rel_diff": 1.8859636262140217e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 2.805545997619629,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.805545997619629,
+          "final_dl": 0.9485053253173829,
+          "gain_db": 4.573916173005533,
+          "se_adapted": 6.943748598098755,
+          "se_deployed": 6.943748598098755,
+          "final_dl_stored": 0.948495032787323,
+          "final_dl_rel_diff": 1.085143274779338e-05
+        }
+      ],
+      "frozen_dl_stored": 2.719138886928558
+    },
+    {
+      "scenario": "B-100-10",
+      "cm": "B",
+      "ds_ns": 100,
+      "ms": 10,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 1.3512665140628815,
+      "se_frozen": 5.5635995054244995,
+      "se_perfect": 8.190680694580077,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 1.0552321076393127,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.0552321076393127,
+          "final_dl": 1.1149985849857331,
+          "gain_db": 0.834666983488737,
+          "se_adapted": 6.0945394372940065,
+          "se_deployed": 6.0945394372940065,
+          "final_dl_stored": 1.115205409526825,
+          "final_dl_rel_diff": 0.00018545869606168003
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 1.3902191877365113,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.3902191877365113,
+          "final_dl": 1.0097007310390473,
+          "gain_db": 1.2654834388633767,
+          "se_adapted": 5.945999398231506,
+          "se_deployed": 5.945999398231506,
+          "final_dl_stored": 1.0097205984592437,
+          "final_dl_rel_diff": 1.9676156182854033e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 1.317632758617401,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.317632758617401,
+          "final_dl": 0.9507496762275696,
+          "gain_db": 1.526748283950181,
+          "se_adapted": 6.187341394424439,
+          "se_deployed": 6.187341394424439,
+          "final_dl_stored": 0.9508120298385621,
+          "final_dl_rel_diff": 6.557932486727245e-05
+        }
+      ],
+      "frozen_dl_stored": 1.3512665140628815
+    },
+    {
+      "scenario": "A-100-45",
+      "cm": "A",
+      "ds_ns": 100,
+      "ms": 45,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 0.8722547215223312,
+      "se_frozen": 6.826364760398865,
+      "se_perfect": 8.064058361053467,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 0.4726070612668991,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.4726070612668991,
+          "final_dl": 1.4019850510358811,
+          "gain_db": -2.0610005393165656,
+          "se_adapted": 6.773205804824829,
+          "se_deployed": 6.826364760398865,
+          "final_dl_stored": 1.4022894385457039,
+          "final_dl_rel_diff": 0.0002170646811249131
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 0.717531394958496,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 0.717531394958496,
+          "final_dl": 0.9519677612185479,
+          "gain_db": -0.3797891210520127,
+          "se_adapted": 6.8669128465652465,
+          "se_deployed": 6.8669128465652465,
+          "final_dl_stored": 0.9516223251819611,
+          "final_dl_rel_diff": 0.0003629969867727878
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 0.8536752432584762,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 0.8536752432584762,
+          "final_dl": 0.9161602845788002,
+          "gain_db": -0.21328132276307887,
+          "se_adapted": 6.858666262626648,
+          "se_deployed": 6.858666262626648,
+          "final_dl_stored": 0.9161934667825699,
+          "final_dl_rel_diff": 3.621746385751411e-05
+        }
+      ],
+      "frozen_dl_stored": 0.8722547215223312
+    },
+    {
+      "scenario": "A-30-10",
+      "cm": "A",
+      "ds_ns": 30,
+      "ms": 10,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 0.24617352947592736,
+      "se_frozen": 7.917821283340454,
+      "se_perfect": 8.08025855064392,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 0.16689127832651138,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.16689127832651138,
+          "final_dl": 0.30922596238553524,
+          "gain_db": -0.990345974942815,
+          "se_adapted": 7.917985734939575,
+          "se_deployed": 7.917821283340454,
+          "final_dl_stored": 0.3092132905870676,
+          "final_dl_rel_diff": 4.098076911114173e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 0.19190235137939454,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.19190235137939454,
+          "final_dl": 0.32746123515069486,
+          "gain_db": -1.2391854327567273,
+          "se_adapted": 7.923858165740967,
+          "se_deployed": 7.917821283340454,
+          "final_dl_stored": 0.3274837204068899,
+          "final_dl_rel_diff": 6.866068385655578e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 0.20498602092266083,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.20498602092266083,
+          "final_dl": 0.40861396670341493,
+          "gain_db": -2.200718547013143,
+          "se_adapted": 7.91726254940033,
+          "se_deployed": 7.917821283340454,
+          "final_dl_stored": 0.4085636106133461,
+          "final_dl_rel_diff": 0.0001232515298981695
+        }
+      ],
+      "frozen_dl_stored": 0.24617352947592736
+    },
+    {
+      "scenario": "C-200-10",
+      "cm": "C",
+      "ds_ns": 200,
+      "ms": 10,
+      "source": "week6_confirm_repair.json",
+      "frozen_dl": 1.0529661571979523,
+      "se_frozen": 6.537196431159973,
+      "se_perfect": 8.341258392333984,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 0.8666884422302246,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 0.8666884422302246,
+          "final_dl": 0.6683251231908798,
+          "gain_db": 1.974266258792451,
+          "se_adapted": 7.360905027389526,
+          "se_deployed": 7.360905027389526,
+          "final_dl_stored": 0.668350699543953,
+          "final_dl_rel_diff": 3.826786310040654e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 1.2051684379577636,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.2051684379577636,
+          "final_dl": 0.6284774810075759,
+          "gain_db": 2.2412469190714193,
+          "se_adapted": 7.50562819480896,
+          "se_deployed": 7.50562819480896,
+          "final_dl_stored": 0.6284201103448868,
+          "final_dl_rel_diff": 9.129348622802098e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 1.055849301815033,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.055849301815033,
+          "final_dl": 0.6463211154937745,
+          "gain_db": 2.119660683133047,
+          "se_adapted": 7.435721311569214,
+          "se_deployed": 7.435721311569214,
+          "final_dl_stored": 0.6462980729341506,
+          "final_dl_rel_diff": 3.565314610827896e-05
+        }
+      ],
+      "frozen_dl_stored": 1.0529661571979523
+    },
+    {
+      "scenario": "C-400-10",
+      "cm": "C",
+      "ds_ns": 400,
+      "ms": 10,
+      "source": "week6_confirm_repair.json",
+      "frozen_dl": 1.7478346252441406,
+      "se_frozen": 5.504501609802246,
+      "se_perfect": 8.255882205963134,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 1.8675436496734619,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.8675436496734619,
+          "final_dl": 0.9392265963554383,
+          "gain_db": 2.6972995650720635,
+          "se_adapted": 5.882848997116088,
+          "se_deployed": 5.882848997116088,
+          "final_dl_stored": 0.9392270851135254,
+          "final_dl_rel_diff": 5.203832969262354e-07
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 1.8390841722488402,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.8390841722488402,
+          "final_dl": 0.9299454998970031,
+          "gain_db": 2.740428414598264,
+          "se_adapted": 5.968278322219849,
+          "se_deployed": 5.968278322219849,
+          "final_dl_stored": 0.9299523091316223,
+          "final_dl_rel_diff": 7.322133137679205e-06
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 1.7066953659057618,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.7066953659057618,
+          "final_dl": 0.9188510978221893,
+          "gain_db": 2.792552000763099,
+          "se_adapted": 6.341100120544434,
+          "se_deployed": 6.341100120544434,
+          "final_dl_stored": 0.9188450253009797,
+          "final_dl_rel_diff": 6.6088633474023445e-06
+        }
+      ],
+      "frozen_dl_stored": 1.7478346252441406
+    },
+    {
+      "scenario": "A-200-1",
+      "cm": "A",
+      "ds_ns": 200,
+      "ms": 1,
+      "source": "week6_confirm_repair.json",
+      "frozen_dl": 1.7378086692094803,
+      "se_frozen": 7.411192445755005,
+      "se_perfect": 8.254972848892212,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 1.4841058731079102,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.4841058731079102,
+          "final_dl": 0.5727509555220603,
+          "gain_db": 4.8203613701125,
+          "se_adapted": 7.769716854095459,
+          "se_deployed": 7.769716854095459,
+          "final_dl_stored": 0.572727975845337,
+          "final_dl_rel_diff": 4.0123195814663084e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 1.7400125026702882,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.7400125026702882,
+          "final_dl": 0.559450340270996,
+          "gain_db": 4.922404170752815,
+          "se_adapted": 7.736164827346801,
+          "se_deployed": 7.736164827346801,
+          "final_dl_stored": 0.55942886531353,
+          "final_dl_rel_diff": 3.838728888977981e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 1.7992658972740174,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.7992658972740174,
+          "final_dl": 0.6050110083818435,
+          "gain_db": 4.582386825472944,
+          "se_adapted": 7.692012062072754,
+          "se_deployed": 7.692012062072754,
+          "final_dl_stored": 0.6049801307916641,
+          "final_dl_rel_diff": 5.103901534581691e-05
+        }
+      ],
+      "frozen_dl_stored": 1.7378086692094803
+    },
+    {
+      "scenario": "A-400-1",
+      "cm": "A",
+      "ds_ns": 400,
+      "ms": 1,
+      "source": "week6_confirm_repair.json",
+      "frozen_dl": 2.39979768037796,
+      "se_frozen": 7.2345238876342775,
+      "se_perfect": 8.198045816421509,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 2.409965753555298,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.409965753555298,
+          "final_dl": 0.9669090986251831,
+          "gain_db": 3.947889822448949,
+          "se_adapted": 7.1187215995788575,
+          "se_deployed": 7.1187215995788575,
+          "final_dl_stored": 0.96693279504776,
+          "final_dl_rel_diff": 2.4506793748425832e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 1.8079271554946899,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.8079271554946899,
+          "final_dl": 0.9372621124982834,
+          "gain_db": 4.083135675740193,
+          "se_adapted": 7.032118158340454,
+          "se_deployed": 7.032118158340454,
+          "final_dl_stored": 0.937281202673912,
+          "final_dl_rel_diff": 2.0367607473787964e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 2.8102118730545045,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.8102118730545045,
+          "final_dl": 0.9575012695789337,
+          "gain_db": 3.990352707271443,
+          "se_adapted": 6.885063152313233,
+          "se_deployed": 6.885063152313233,
+          "final_dl_stored": 0.9575022161006927,
+          "final_dl_rel_diff": 9.885321863135144e-07
+        }
+      ],
+      "frozen_dl_stored": 2.39979768037796
+    },
+    {
+      "scenario": "A-200-30",
+      "cm": "A",
+      "ds_ns": 200,
+      "ms": 30,
+      "source": "week6_confirm_repair.json",
+      "frozen_dl": 1.5530811727046967,
+      "se_frozen": 7.438706040382385,
+      "se_perfect": 8.277995014190674,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 2.282660973072052,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.282660973072052,
+          "final_dl": 0.8266862607002259,
+          "gain_db": 2.7385343514721203,
+          "se_adapted": 7.453198852539063,
+          "se_deployed": 7.453198852539063,
+          "final_dl_stored": 0.8267100131511689,
+          "final_dl_rel_diff": 2.8731297026941762e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 2.450884521007538,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.450884521007538,
+          "final_dl": 0.8026536405086517,
+          "gain_db": 2.866659751627777,
+          "se_adapted": 7.455707569122314,
+          "se_deployed": 7.455707569122314,
+          "final_dl_stored": 0.8026436060667038,
+          "final_dl_rel_diff": 1.2501740339137384e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 1.5441363453865051,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 1.5441363453865051,
+          "final_dl": 0.7743778941035271,
+          "gain_db": 3.0224120815560758,
+          "se_adapted": 7.522227687835693,
+          "se_deployed": 7.522227687835693,
+          "final_dl_stored": 0.7743892541527748,
+          "final_dl_rel_diff": 1.4669688644067443e-05
+        }
+      ],
+      "frozen_dl_stored": 1.5530811727046967
+    },
+    {
+      "scenario": "A-400-30",
+      "cm": "A",
+      "ds_ns": 400,
+      "ms": 30,
+      "source": "week6_confirm_repair.json",
+      "frozen_dl": 2.4091012930870055,
+      "se_frozen": 7.109778108596802,
+      "se_perfect": 8.14195996284485,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 2.286884880065918,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.286884880065918,
+          "final_dl": 1.1214521050453186,
+          "gain_db": 3.320743302557951,
+          "se_adapted": 6.861855993270874,
+          "se_deployed": 6.861855993270874,
+          "final_dl_stored": 1.1214177656173705,
+          "final_dl_rel_diff": 3.062144100165512e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 2.103085994720459,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.103085994720459,
+          "final_dl": 1.0473848104476928,
+          "gain_db": 3.6174878941464548,
+          "se_adapted": 6.728925819396973,
+          "se_deployed": 6.728925819396973,
+          "final_dl_stored": 1.047387845516205,
+          "final_dl_rel_diff": 2.8977503654089465e-06
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 2.2824029207229612,
+          "switch_on": true,
+          "frozen_err_on_reports_stored": 2.2824029207229612,
+          "final_dl": 1.0920517194271087,
+          "gain_db": 3.436118537447094,
+          "se_adapted": 6.6934120559692385,
+          "se_deployed": 6.6934120559692385,
+          "final_dl_stored": 1.0920541310310363,
+          "final_dl_rel_diff": 2.2083190376183442e-06
+        }
+      ],
+      "frozen_dl_stored": 2.4091012930870055
+    },
+    {
+      "scenario": "A-50-10",
+      "cm": "A",
+      "ds_ns": 50,
+      "ms": 10,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 0.36088285148143767,
+      "se_frozen": 8.06205985069275,
+      "se_perfect": 8.3196923828125,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 0.24143298268318175,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.24143298268318175,
+          "final_dl": 0.3624129232764244,
+          "gain_db": -0.01837430140984342,
+          "se_adapted": 8.112063665390014,
+          "se_deployed": 8.06205985069275,
+          "final_dl_stored": 0.36245112895965576,
+          "final_dl_rel_diff": 0.00010540919914095894
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 0.21540645658969879,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.21540645658969879,
+          "final_dl": 0.3759942954778671,
+          "gain_db": -0.1781501029525483,
+          "se_adapted": 8.142090711593628,
+          "se_deployed": 8.06205985069275,
+          "final_dl_stored": 0.3760472655296326,
+          "final_dl_rel_diff": 0.00014086009026248927
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 0.2834176778793335,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.2834176778793335,
+          "final_dl": 0.4616777241230011,
+          "gain_db": -1.0697267477710493,
+          "se_adapted": 8.127937507629394,
+          "se_deployed": 8.06205985069275,
+          "final_dl_stored": 0.46172324895858763,
+          "final_dl_rel_diff": 9.859766795193595e-05
+        }
+      ],
+      "frozen_dl_stored": 0.36088285148143767
+    },
+    {
+      "scenario": "A-100-3",
+      "cm": "A",
+      "ds_ns": 100,
+      "ms": 3,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 0.3968976544588804,
+      "se_frozen": 7.8066512298583985,
+      "se_perfect": 8.252644910812378,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 0.26650546193122865,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.26650546193122865,
+          "final_dl": 0.23023301757872106,
+          "gain_db": 2.365109266992425,
+          "se_adapted": 8.046005249023438,
+          "se_deployed": 7.8066512298583985,
+          "final_dl_stored": 0.23021809056401252,
+          "final_dl_rel_diff": 6.483858271940351e-05
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 0.33200623393058776,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.33200623393058776,
+          "final_dl": 0.3909359087049961,
+          "gain_db": 0.06572968777960764,
+          "se_adapted": 7.982290925979615,
+          "se_deployed": 7.8066512298583985,
+          "final_dl_stored": 0.3909869284927845,
+          "final_dl_rel_diff": 0.00013048975316144648
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 0.4386933773756027,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.4386933773756027,
+          "final_dl": 0.19875210657715797,
+          "gain_db": 3.0036679192212326,
+          "se_adapted": 8.070312604904174,
+          "se_deployed": 7.8066512298583985,
+          "final_dl_stored": 0.19875475235283374,
+          "final_dl_rel_diff": 1.3311760571502419e-05
+        }
+      ],
+      "frozen_dl_stored": 0.3968976544588804
+    },
+    {
+      "scenario": "E-100-10",
+      "cm": "E",
+      "ds_ns": 100,
+      "ms": 10,
+      "source": "week4_fewshot_study.json",
+      "frozen_dl": 0.06215252473950386,
+      "se_frozen": 8.24427921295166,
+      "se_perfect": 8.30158374786377,
+      "runs": [
+        {
+          "draw": 0,
+          "k": 5,
+          "labelled": [
+            35,
+            0,
+            12,
+            24,
+            18
+          ],
+          "frozen_err_on_reports": 0.07031047940254212,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.07031047940254212,
+          "final_dl": 0.055065842643380165,
+          "gain_db": 0.5257648571559574,
+          "se_adapted": 8.249765148162842,
+          "se_deployed": 8.24427921295166,
+          "final_dl_stored": 0.055065933614969254,
+          "final_dl_rel_diff": 1.6520484284213145e-06
+        },
+        {
+          "draw": 1,
+          "k": 5,
+          "labelled": [
+            1,
+            4,
+            21,
+            18,
+            33
+          ],
+          "frozen_err_on_reports": 0.06313680559396743,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.06313680559396743,
+          "final_dl": 0.053339163437485695,
+          "gain_db": 0.6641257509891076,
+          "se_adapted": 8.250786342620849,
+          "se_deployed": 8.24427921295166,
+          "final_dl_stored": 0.05334339663386345,
+          "final_dl_rel_diff": 7.935745837126425e-05
+        },
+        {
+          "draw": 2,
+          "k": 5,
+          "labelled": [
+            32,
+            0,
+            38,
+            15,
+            6
+          ],
+          "frozen_err_on_reports": 0.07636097669601441,
+          "switch_on": false,
+          "frozen_err_on_reports_stored": 0.07636097669601441,
+          "final_dl": 0.05956026382744312,
+          "gain_db": 0.18502162274075573,
+          "se_adapted": 8.247189331054688,
+          "se_deployed": 8.24427921295166,
+          "final_dl_stored": 0.05956092864274978,
+          "final_dl_rel_diff": 1.116193655487659e-05
+        }
+      ],
+      "frozen_dl_stored": 0.06215252473950386
+    }
+  ]
+}

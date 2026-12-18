@@ -15,6 +15,8 @@ Paper numbering:
   table4_reports.tex          few-report repair with the switch, 8 scenarios                          (Table V)
   table6_confirm.tex          confirmation on 6 fresh scenarios fixed in advance (experiment 14)      (Table VI)
   table5_realistic.tex        perfect vs noisy vs compressed reports                                  (Table VII)
+  table7_spectral_efficiency.tex  spectral efficiency before / after 5 reports (experiment 15;      (Table VIII)
+                              additional evaluation, not pre-registered)
 """
 import csv
 import json
@@ -43,12 +45,12 @@ def sgn(x, nd=2):
     return s.replace("-", "$-$") if x < 0 else s
 
 
-def write(name, caption, lab, colspec, header, rows, note=None, wide=False):
+def write(name, caption, lab, colspec, header, rows, note=None, wide=False, top=None):
     env = "table*" if wide else "table"
     lines = [f"% made by analysis/make_tables.py from results/ - do not edit by hand; re-run the script instead",
              f"\\begin{{{env}}}[t]", "\\centering", f"\\caption{{{caption}}}", f"\\label{{{lab}}}",
-             "\\footnotesize", "\\setlength{\\tabcolsep}{4pt}", f"\\begin{{tabular}}{{{colspec}}}", "\\toprule",
-             " & ".join(header) + " \\\\", "\\midrule"]
+             "\\footnotesize", "\\setlength{\\tabcolsep}{4pt}", f"\\begin{{tabular}}{{{colspec}}}", "\\toprule"]
+    lines += (top or []) + [" & ".join(header) + " \\\\", "\\midrule"]
     for r in rows:
         lines.append("\\midrule" if r == "MID" else " & ".join(r) + " \\\\")
     lines += ["\\bottomrule", "\\end{tabular}"]
@@ -222,8 +224,35 @@ def table5():
           ["Scenario"] + [n for _, n in vs], rows, note)
 
 
+def table7():
+    """Spectral efficiency of the 5-report repair (experiment 15; additional evaluation, not pre-registered)."""
+    res = {r["scenario"]: r for r in load("spectral_efficiency_k5.json")["results"]}
+    main = ["A-200-10", "A-400-10", "B-100-10", "A-100-3", "E-100-10", "A-50-10", "A-100-45", "A-30-10"]   # Table V order
+    fresh = ["C-200-10", "C-400-10", "A-200-1", "A-400-1", "A-200-30", "A-400-30"]                      # Table VI order
+
+    def row(s):
+        r = res[s]
+        se5 = st.mean(x["se_deployed"] for x in r["runs"])
+        nm5 = st.mean(x["final_dl"] if x["switch_on"] else r["frozen_dl"] for x in r["runs"])
+        gap = r["se_perfect"] - r["se_frozen"]
+        closed = (f"{100 * (se5 - r['se_frozen']) / gap:.0f}\\%".replace("-", "$-$")) if gap > 1e-9 else "--"
+        return [label(s), f"{r['frozen_dl']:.2f}", f"{nm5:.2f}", f"{r['se_frozen']:.2f}", "\\textbf{" + f"{se5:.2f}" + "}",
+                f"{r['se_perfect']:.2f}", closed]
+    rows = [row(s) for s in main if s in res] + ["MID"] + [row(s) for s in fresh if s in res]
+    note = ("SE: spectral efficiency of a beamformer pointed along the predicted channel and evaluated on the true one, "
+            "at 10\\,dB SNR (the metric of the CSI-4CAST test), averaged over subcarriers, the 4 predicted steps, the held-out "
+            "samples and 3 draws. Same adaptations as Tables~\\ref{tab:reports} and~\\ref{tab:confirm} (re-run; their NMSE "
+            "reproduced). @5: after 5 reports, with the switch (switch off = frozen model). Perfect: true channel (upper bound). "
+            "Gap closed = (SE @5 $-$ frozen SE) / (perfect SE $-$ frozen SE). Below the line: the six fresh scenarios of "
+            "Table~\\ref{tab:confirm}. Additional evaluation, not pre-registered.")
+    top = ["& \\multicolumn{2}{c}{NMSE} & \\multicolumn{3}{c}{SE (bit/s/Hz)} & \\\\",
+           "\\cmidrule(lr){2-3} \\cmidrule(lr){4-6}"]
+    write("table7_spectral_efficiency", "Spectral efficiency before and after the repair with five DL reports (with the switch).",
+          "tab:se", "lcccccc", ["Scenario", "Frozen", "@5", "Frozen", "@5", "Perfect", "Gap closed"], rows, note, top=top)
+
+
 if __name__ == "__main__":
-    for f in (table0, table1, table2, table3, table4, table5, table6):
+    for f in (table0, table1, table2, table3, table4, table5, table6, table7):
         try:
             f()
         except FileNotFoundError as e:
