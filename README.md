@@ -1,6 +1,6 @@
 # Learned FDD CSI Predictors Memorize the Frequency Map
 
-Code and results for **“Learned FDD CSI Predictors Memorize the Frequency Map: Why Uplink Signals Cannot Fix Them, and How a Few Downlink Reports Can”** (preprint: *link to be added*).
+Code and results for **“Learned FDD CSI Predictors Memorize the Frequency Map: Why Uplink Signals Cannot Fix Them, and How Far a Few Downlink Reports Go”** (preprint: *link to be added*).
 
 Deep-learning predictors of downlink CSI in FDD systems predict the future downlink from the past uplink. They generalize poorly to new propagation conditions. Using the public [CSI-4CAST](https://github.com/AI4OPT/CSI-4CAST) benchmark, this repository shows **where** they fail, **why** free uplink signals cannot fix it, and **how** a handful of downlink reports can.
 
